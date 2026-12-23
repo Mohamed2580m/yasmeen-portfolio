@@ -19,6 +19,7 @@ content:
     icon: LayoutTop
     type: collection
     path: content/sections
+    format: json
     # A section file can be edited but never created, renamed or deleted,
     # so a mistake in the panel cannot remove a section from the site.
     operations:
