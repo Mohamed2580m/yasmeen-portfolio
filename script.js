@@ -222,7 +222,7 @@
   var box = document.getElementById("lightbox");
   if (!box) return;
 
-  var tiles = Array.prototype.slice.call(document.querySelectorAll("#graduation [data-full]"));
+  var tiles = Array.prototype.slice.call(document.querySelectorAll("main [data-full]"));
   var stage = document.getElementById("lightbox-stage");
   var capEl = document.getElementById("lightbox-cap");
   var idxEl = document.getElementById("lightbox-index");

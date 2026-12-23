@@ -1,0 +1,179 @@
+# Pages CMS configuration - Yasmeen Ahmed portfolio
+# Content lives in content/sections/*.json. `node build.mjs` renders it into dist/.
+# Panel: https://app.pagescms.org/github/Mohamed2580m/yasmeen-portfolio
+
+media:
+  - name: photos
+    label: Photos
+    icon: Image01
+    input: assets/img/uploads
+    output: /assets/img/uploads
+    categories: [image]
+    extensions: [jpg, jpeg, png, webp, avif]
+    rename: safe
+    maxsize: 3MB
+
+content:
+  - name: sections
+    label: Sections
+    icon: LayoutTop
+    type: collection
+    path: content/sections
+    # A section file can be edited but never created, renamed or deleted,
+    # so a mistake in the panel cannot remove a section from the site.
+    operations:
+      create: false
+      rename: false
+      delete: false
+    view:
+      primary: name
+      fields: [name, order]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: name
+        label: Section name
+        type: string
+        required: true
+      - name: intro
+        label: Section intro
+        type: text
+        description: Optional line shown under the section title.
+      - name: order
+        label: Section order
+        type: number
+        required: true
+        description: "2 = Graduation project, 3 = Exterior, 4 = Interior."
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        options:
+          collapsible:
+            collapsed: false
+            summary: "{index}. {title}"
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: year
+            label: Year
+            type: string
+          - name: location
+            label: Location
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: subtitle
+            label: Subtitle
+            type: string
+            description: Leave empty to build it from location and year.
+          - name: badge
+            label: Badge
+            type: string
+            description: Optional label such as "Distinction".
+          - name: cover
+            label: Cover image
+            type: image
+            options:
+              media: photos
+              extensions: [jpg, jpeg, png, webp, avif]
+              maxsize: 3MB
+          - name: order
+            label: Order
+            type: number
+          - name: photos
+            label: Photos
+            type: object
+            list: true
+            options:
+              collapsible:
+                collapsed: true
+                summary: "{index}. {name}"
+            fields:
+              - name: name
+                label: Caption
+                type: string
+                required: true
+              - name: image
+                label: Image
+                type: image
+                required: true
+                options:
+                  media: photos
+                  extensions: [jpg, jpeg, png, webp, avif]
+                  maxsize: 3MB
+              - name: size
+                label: Size
+                type: select
+                default: half
+                options:
+                  values:
+                    - value: full
+                      label: Full width
+                    - value: half
+                      label: Half width
+                    - value: third
+                      label: One third width
+                    - value: band
+                      label: Wide banner
+                    - value: render
+                      label: Full-screen render
+              - name: scale
+                label: Scale note
+                type: string
+                description: For drawings, such as "Scale 1:500". Leave empty for photos.
+              - name: legend
+                label: Legend
+                type: string
+                list: true
+                description: Numbered list shown under a plan.
+              - name: alt
+                label: Image description
+                type: text
+                description: Read by screen readers and search engines.
+              - name: group
+                label: Group heading
+                type: string
+                description: Graduation project only - Plans, Sections & elevations or Exterior renders. Leave empty on the other sections.
+              - name: zoom
+                type: image
+                hidden: true
+                options:
+                  media: photos
+              - name: caption
+                type: string
+                hidden: true
+              - name: groupNote
+                type: string
+                hidden: true
+              - name: ariaLabel
+                type: string
+                hidden: true
+              - name: srcset
+                type: string
+                hidden: true
+              - name: sizes
+                type: string
+                hidden: true
+              - name: width
+                type: number
+                hidden: true
+              - name: height
+                type: number
+                hidden: true
+              - name: maxWidth
+                type: number
+                hidden: true
+      - name: id
+        type: string
+        hidden: true
+      - name: headingId
+        type: string
+        hidden: true
+      - name: layout
+        type: string
+        hidden: true

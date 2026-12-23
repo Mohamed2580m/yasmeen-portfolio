@@ -1,0 +1,10 @@
+{
+  "id": "exterior",
+  "headingId": "exterior-title",
+  "layout": "gallery",
+  "name": "Exterior",
+  "intro": "Facades, courtyards and the landscape around them.",
+  "emptyNote": "Photos to be added",
+  "order": 3,
+  "projects": []
+}

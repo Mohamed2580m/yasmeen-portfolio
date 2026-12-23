@@ -1,0 +1,10 @@
+{
+  "id": "interior",
+  "headingId": "interior-title",
+  "layout": "gallery",
+  "name": "Interior",
+  "intro": "Rooms, materials and the light inside them.",
+  "emptyNote": "Photos to be added",
+  "order": 4,
+  "projects": []
+}
