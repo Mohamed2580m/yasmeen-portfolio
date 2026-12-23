@@ -1,20 +1,7 @@
 {
-  "name": "Exterior1",
-  "intro": "Facades, courtyards and the landscape around them.22",
+  "name": "Exterior",
+  "intro": "Facades, courtyards and the landscape around them.",
   "order": 3,
-  "emptyNote": "Gsgs",
-  "projects": [
-    {
-      "title": "Gs",
-      "year": "Gxhs",
-      "location": "Bdhs",
-      "description": "Hdhd",
-      "subtitle": "Hdhd",
-      "badge": "Hdhd",
-      "cover": "/assets/img/uploads/img-5949.png",
-      "order": 773
-    }
-  ],
   "id": "exterior",
   "headingId": "exterior-title",
   "layout": "gallery"
