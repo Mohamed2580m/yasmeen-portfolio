@@ -2,18 +2,6 @@
   "name": "Exterior",
   "intro": "Facades, courtyards and the landscape around them.",
   "order": 3,
-  "projects": [
-    {
-      "title": "Test project",
-      "photos": [
-        {
-          "name": "Test photo",
-          "image": "/assets/img/uploads/test-photo.jpg",
-          "size": "half"
-        }
-      ]
-    }
-  ],
   "id": "exterior",
   "headingId": "exterior-title",
   "layout": "gallery"
