@@ -46,6 +46,10 @@ content:
         type: number
         required: true
         description: "2 = Graduation project, 3 = Exterior, 4 = Interior."
+      - name: emptyNote
+        label: Empty section note
+        type: string
+        description: Shown while a section has no projects. Leave empty for "Photos to be added".
       - name: projects
         label: Projects
         type: object
